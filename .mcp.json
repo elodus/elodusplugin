@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "elodus": {
+      "type": "http",
+      "url": "https://elod.us/oauth-mcp"
+    }
+  }
+}
