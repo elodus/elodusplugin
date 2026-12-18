@@ -1,7 +1,7 @@
 {
   "name": "elodus",
   "displayName": "Elodus",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Work in your Elodus workspaces from Claude: documents, slide decks, apps, data models, business processes, work orders and research, through the Elodus connector.",
   "author": {
     "name": "Elodus LLC",

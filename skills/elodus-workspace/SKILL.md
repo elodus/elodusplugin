@@ -18,10 +18,11 @@ Elodus (https://elod.us) keeps a project's documents, slide decks, interactive a
 
 - **Writing (specs, reports, notes):** `create_document` with a kind from `list_object_types`, then `append_section` and `update_section`.
 - **Slide decks:** `create_document` with kind `presentation`; each section is a slide. Prefer a slide that shows an existing item live (`@present:document:<id>`, `@present:app:<slug>`) over retyping it. `style_slide` and `preview_slide` adjust and check a slide.
-- **Interactive tools, calculators, forms, polls:** apps. `list_app_templates` then `create_app_from_template`, or `create_app` with one self-contained HTML page. `update_app` changes one.
+- **Interactive tools, calculators, forms, polls:** apps. `list_app_templates` then `create_app_from_template`, or `create_app` with one self-contained HTML page. `update_app` changes one. Run `check_app` after creating or changing an app to catch errors before the person opens it.
 - **Databases:** `create_database`, `create_data_model_entity`, `add_data_model_field`, `set_data_model_field_fk`; `get_data_model` draws the diagram.
 - **Processes:** `build_business_process`, or `extract_business_process` from a document.
 - **Work for an agent:** `create_workorder`; `run_workorder` claims one and `submit_workorder_response` posts the result.
+- **Git repositories:** `list_repo_files` and `get_repo_file` read a linked repo; `write_repo_file` commits and pushes one text file. It pushes with the person's own GitHub login, so they connect GitHub in their Elodus profile first. Files under `.github/workflows/` and `.github/actions/` can't be changed this way.
 - **Research:** `research_search` searches every enabled source at once; `crossref_get_bibtex` gives citations; keep finds with `create_collection` and `add_to_collection`.
 
 ## Rules of the road
