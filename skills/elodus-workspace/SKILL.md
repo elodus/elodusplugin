@@ -22,7 +22,6 @@ Elodus (https://elod.us) keeps a project's documents, slide decks, interactive a
 - **Databases:** `create_database`, `create_data_model_entity`, `add_data_model_field`, `set_data_model_field_fk`; `get_data_model` draws the diagram.
 - **Processes:** `build_business_process`, or `extract_business_process` from a document.
 - **Work for an agent:** `create_workorder`; `run_workorder` claims one and `submit_workorder_response` posts the result.
-- **Git repositories:** `list_repo_files` and `get_repo_file` read a linked repo; `write_repo_file` commits and pushes one text file. It pushes with the person's own GitHub login, so they connect GitHub in their Elodus profile first. Files under `.github/workflows/` and `.github/actions/` can't be changed this way.
 - **Research:** `research_search` searches every enabled source at once; `crossref_get_bibtex` gives citations; keep finds with `create_collection` and `add_to_collection`.
 
 ## Rules of the road
